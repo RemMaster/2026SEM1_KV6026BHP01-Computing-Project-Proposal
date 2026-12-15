@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Redirecting to wishlist ...</title>
+
+    <script type="module">
+        import { SessionIdManager } from './js/session.mjs';
+
+        const mgr = new SessionIdManager('sid');
+        window.sid = mgr.sessionId;
+
+        window.goto('./order/wishlist.html');
+    </script>
+</head>
+
+<body>
+    <p>If you are not redirected automatically, follow this <a href="./order/wishlist.html">link to wishlist</a>.</p>
+</body>
+
+</html>

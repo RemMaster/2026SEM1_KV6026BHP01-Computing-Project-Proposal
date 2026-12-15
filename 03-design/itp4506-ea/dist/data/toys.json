@@ -1,0 +1,82 @@
+[
+    {
+        "id": "T001",
+        "name": "Classic Teddy Bear",
+        "price": 199,
+        "image": "/images/toys/teddy.jpg",
+        "description": "Soft, cuddly, 30cm tall. Perfect for all ages.",
+        "customizable": true
+    },
+    {
+        "id": "T002",
+        "name": "Smart Robot Buddy",
+        "price": 399,
+        "image": "/images/toys/robot.jpg",
+        "description": "Interactive robot with voice & lights.",
+        "customizable": true
+    },
+    {
+        "id": "T003",
+        "name": "Princess Doll",
+        "price": 149,
+        "image": "/images/toys/doll.jpg",
+        "description": "Beautiful dress, long hair, 25cm.",
+        "customizable": false
+    },
+    {
+        "id": "T004",
+        "name": "Race Car Set",
+        "price": 299,
+        "image": "/images/toys/racecar.jpg",
+        "description": "Includes 2 cars and a track.",
+        "customizable": false
+    },
+    {
+        "id": "T005",
+        "name": "Building Blocks",
+        "price": 249,
+        "image": "/images/toys/blocks.jpg",
+        "description": "100 colorful blocks for endless creativity.",
+        "customizable": false
+    },
+    {
+        "id": "T006",
+        "name": "Stuffed Bunny",
+        "price": 179,
+        "image": "/images/toys/bunny.jpg",
+        "description": "Soft plush bunny, 28cm tall.",
+        "customizable": true
+    },
+    {
+        "id": "T007",
+        "name": "Action Figure Set",
+        "price": 219,
+        "image": "/images/toys/actionfigures.jpg",
+        "description": "Set of 3 action figures with accessories.",
+        "customizable": false
+    },
+    {
+        "id": "T008",
+        "name": "Puzzle Game",
+        "price": 129,
+        "image": "/images/toys/puzzle.jpg",
+        "description": "500-piece jigsaw puzzle.",
+        "customizable": false
+    },
+    {
+        "id": "T009",
+        "name": "Musical Keyboard",
+        "price": 349,
+        "image": "/images/toys/keyboard.jpg",
+        "description": "Mini keyboard with 32 keys and built-in songs.",
+        "customizable": false
+    },
+    {
+        "id": "T010",
+        "name": "Dinosaur Figure",
+        "price": 159,
+        "image": "/images/toys/dinosaur.jpg",
+        "description": "Realistic T-Rex figure, 20cm tall.",
+        "customizable": true
+    }
+]

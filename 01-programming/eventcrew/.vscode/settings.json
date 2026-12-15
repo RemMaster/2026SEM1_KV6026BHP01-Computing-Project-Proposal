@@ -1,0 +1,8 @@
+{
+    "[django-html][jinja][jinja-html][jinja2][html-hubl][hubl-html][twig][html-nunjucks][njk][nunjucks][handlebars][hbs][spacebars][liquid][jekyll][go-template][go-tmpl][gotemplate][GoTemplate][gohtml][GoHTML][gotmpl][hugo-html][mustache][htmlmustache][tera][askama-html][html]": {
+        "editor.defaultFormatter": "monosans.djlint"
+    },
+    "[html]": {
+        "editor.defaultFormatter": "monosans.djlint"
+    }
+}

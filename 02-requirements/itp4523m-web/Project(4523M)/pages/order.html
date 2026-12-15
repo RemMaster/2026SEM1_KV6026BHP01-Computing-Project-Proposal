@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Make Order</title>
+    <link rel="stylesheet" href="../style/style.css">
+    <link rel="stylesheet" href="../style/font.css">
+    <link rel="stylesheet" href="../style/index.css">
+    <link rel="stylesheet" href="../style/order.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Comic+Neue:wght@700&family=Montserrat:wght@200&display=swap" rel="stylesheet">
+    <script type="text/javascript" src="../script/main.js"></script>
+    <script type="text/javascript" src="../script/order.js"></script>
+</head>
+<body>
+    <div class="container">
+        <!--	header	-->
+        <header>
+			<div class="menu_btn_container" onclick="changeIcon(this);toggleNav()">
+				<div class="menu_btn">
+					<div class="menu_icon">
+						<span class="bar" id="bar1"></span>
+						<span class="bar" id="bar2"></span>
+					</div>
+				</div>
+			</div>
+			<div class="side_nav" id="sideNav">
+				<div class="side_menu">
+                    <a class="Sunshine_menu"><img src="../source/other/SunShine.png" alt="">                        
+                        <div class="welcome_content">
+                            <span class="hi">Welcome!</span>
+                        </div>
+                    </a>
+					<div class="menu_list_container">
+						<ul>
+                            <li><a href="../CustomerIndex.html">My Home</a></li>
+                            <li><a href="../pages/order.html">Make Order</a></li>
+                            <li><a href="../pages/order_record.html">Order Record</a></li>
+                            <li><a href="../pages/information.html">Information</a></li>
+                            <li><a href="../index.html"><img src="../source/other/logout.png"></a></li>
+						</ul>
+					</div>
+				</div>
+			</div>
+		</header>
+
+        <main>
+            <div class="main_container">
+                <div class="page_title">
+                    <h1>Make Order</h1>
+                </div>
+
+                <div class="mb-3">
+                    <label for="sortOptions">Sort by:</label>
+                    <select id="sortOptions" class="custom-select" onchange="sortProducts()">
+                        <option value="price_desc">Item Price (High to Low)</option>
+                        <option value="price_asc">Item Price (Low to High)</option>
+                        <option value="stock_desc">Stock Quantity (High to Low)</option>
+                        <option value="stock_asc">Stock Quantity (Low to High)</option>
+                    </select>
+                </div>
+
+                <table class="custom-table" id="productTable">
+                    <thead>
+                        <tr>
+                            <th>Item #</th>
+                            <th>Item</th>
+                            <th>Item Price</th>
+                            <th>Stock Quantity</th>
+                            <th>Order Quantity</th>
+                        </tr>
+                    </thead>
+                    <tbody id="productTableBody">
+                        <!-- 商品數據由 JS 動態填充 -->
+                    </tbody>
+                </table>
+
+                <div class="order-form">
+                    <div class="form-group">
+                        <label for="CustomerID">Your ID</label>
+                        <input type="text" value="C1789" readonly required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="CustomerName">Name</label>
+                        <input type="text" id="deliveryAddress" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="CustomerPassword">Password</label>
+                        <input type="text" id="deliveryAddress" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="CustomerPhoneNumber">Phone Number</label>
+                        <input type="text" id="deliveryAddress" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="deliveryAddress">Delivery Address</label>
+                        <input type="text" id="deliveryAddress" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="deliveryDate">Delivery Date (yyyy/mm/dd)</label>
+                        <input type="date" id="deliveryDate" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="discount">Discount</label>
+                        <input type="text" id="discount">
+                    </div>
+
+                    <div class="total-amount">
+                        <p>Total Amount: <span id="totalAmount">0</span></p>
+                    </div>
+
+                    <div class="form-group">
+                        <div  class="nozh">
+                            <button class="submit-btn" onclick="submitOrder()">Submit Order</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+
+        <footer>
+            <div class="footer_Inner">
+				<span>&copy;2025 IVE(ST).SE1B Ben&Tony all rights reserved.</span>
+            </div>
+        </footer>
+    </div>
+</body>
+</html>

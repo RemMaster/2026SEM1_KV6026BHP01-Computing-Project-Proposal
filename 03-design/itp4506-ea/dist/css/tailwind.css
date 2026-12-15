@@ -1,0 +1,43 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html {
+    @apply overflow-y-scroll;
+}
+
+b, strong {
+    @apply font-[600];
+}
+
+.page-title {
+    @apply text-2xl my-6 font-[500];
+}
+
+.badge-rounded {
+    @apply !rounded-full !px-2;
+}
+
+.badge-static {
+    @apply !float-none !ml-0;
+}
+
+.btn, .btn-large, .btn-small, .btn-flat {
+    @apply rounded-full;
+}
+
+.tabs-content.carousel.carousel-slider {
+    @apply transition-[height] duration-100 ease-linear;
+}
+
+.detail-table tr {
+    @apply border-b-0;
+}
+
+.detail-table td {
+    @apply p-0;
+}
+
+.materialboxed.active {
+    @apply !rounded-b-[12px];
+}

@@ -1,0 +1,24 @@
+﻿68b4eba (HEAD -> main, origin/main, origin/HEAD) chore: remove deprecated v1-v3 root test files superseded by tests/ suite
+6c980f9 test(security): migrate to layered security test suites (108 tests) and add SECURITY.md
+1316b38 style(ui): refine responsive styles, add demo event assets/credits, and add rendering, browser, and acceptance tests (Note: Also include the .webp image files under static/demo-events/ in v4.)
+c328301 test(architecture): migrate to modular test harness with application flow, concurrency, and golden-path tests
+1b19781 feat(events): add demo event seeding and unit/integration tests for database and event flows
+3d869f5 chore(project): migrate to pyproject.toml/uv, add test plans, architecture docs, and packaging script
+d299fa6 fix(security): refine evidence route access controls and verification checks
+b8bd9c3 feat(ui): add event gallery, applicant/staff detail views, and browser tests
+3741372  feat(workflows): add application/waitlist/attendance workflows and workflow tests
+0225020 feat(events): add event rules, media handling, and demo poster attachment tool
+2b8b22f chore(release): add SHA-256 manifest, test dependencies, and updated categories for v3
+039b80b fix(security): harden upload validation and update evidence security tests
+7e644d2 feat(ui): add contractor status, registration pending, and staff review templates
+b6ca9dd feat(review): implement contractor review module and feature tests
+e60bc9a feat(ui): add contractor status, registration pending, and staff review templates
+b249e73 feat(core): extend server routes, database queries, and schema for contractor review
+bdad7a2 feat(core): extend server routes, database queries, and schema for contractor review
+00a7e95 docs(project): update README, demo launcher, and test result snapshots for v2
+4007a00 feat(security): add password hashing, upload validation, private evidence routes, and evidence tests
+ace8e37 Merge branch 'main' of https://github.com/RemMaster/2026SEM1_KV6014BHP01-Computing-Group-Project
+8e2f742  test(core): add initial automated test suite
+927b859 feat(ui): add base Jinja2 templates, role views, and initial stylesheet
+581cd4d feat(core): add initial HTTP server, SQLite schema, and database layer
+a34fa85 chore(project): initialize repository config, categories, README, and demo launcher

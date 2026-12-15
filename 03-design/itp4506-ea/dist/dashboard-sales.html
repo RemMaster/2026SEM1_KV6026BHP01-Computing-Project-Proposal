@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sales Dashboard | Smile & Sunshine</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="/css/styles.css">
+
+    <!-- JS -->
+    <script src="/js/chart.min.js"></script><!-- Chart.js for Statistics -->
+    <script src="/js/jquery.min.js"></script>
+    <script src="/js/materialize.min.js"></script>
+    <script type="module" src="/js/scripts.mjs"></script>
+</head>
+
+<body>
+    <nav id="navBar"></nav>
+
+    <!-- Main Content -->
+    <div class="container mt-8 mb-12">
+
+        <!-- Welcome Card -->
+        <div class="row">
+            <div class="col s12">
+                <div class="card hoverable" style="border-radius: 18px; overflow: hidden;">
+                    <div class="card-content pink-text text-accent-2">
+                        <h4 class="center-align page-title">
+                            <i class="material-icons large">dashboard</i><br>
+                            Sales Dashboard
+                        </h4>
+                        <p class="center grey-text text-darken-1">
+                            Welcome back, <strong id="staffName"></strong>! Manage orders and track performance.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Quick Stats -->
+        <div class="row">
+            <div class="col s12 m6 l3">
+                <div class="card small pink lighten-5 hoverable">
+                    <div class="card-content center h-full content-center">
+                        <i class="material-icons large pink-text text-accent-2">pending_actions</i>
+                        <h5 class="pink-text text-accent-2 text-2xl mt-2" id="pendingCount">0</h5>
+                        <p class="grey-text text-darken-2">Pending</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col s12 m6 l3">
+                <div class="card small blue lighten-5 hoverable">
+                    <div class="card-content center h-full content-center">
+                        <i class="material-icons large blue-text text-darken-2">local_shipping</i>
+                        <h5 class="blue-text text-darken-2 text-2xl mt-2" id="processingCount">0</h5>
+                        <p class="grey-text text-darken-2">Processing</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col s12 m6 l3">
+                <div class="card small teal lighten-5 hoverable">
+                    <div class="card-content center h-full content-center">
+                        <i class="material-icons large teal-text text-darken-1">inventory</i>
+                        <h5 class="teal-text text-darken-1 text-2xl mt-2" id="shippedCount">0</h5>
+                        <p class="grey-text text-darken-2">Shipped</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col s12 m6 l3">
+                <div class="card small green lighten-5 hoverable">
+                    <div class="card-content center h-full content-center">
+                        <i class="material-icons large green-text text-darken-2">check_circle</i>
+                        <h5 class="green-text text-darken-2 text-2xl mt-2" id="deliveredCount">0</h5>
+                        <p class="grey-text text-darken-2">Delivered</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Chart & Recent Orders -->
+        <div class="row">
+            <!-- Order Status Chart -->
+            <div class="col s12 l6">
+                <div class="card hoverable" style="border-radius: 18px;">
+                    <div class="card-content">
+                        <div class="center pink-text text-accent-2 !text-xl !mb-8 !mt-0">
+                            <i class="material-icons left">pie_chart</i> Order Status Overview
+                        </div>
+                        <canvas id="orderChart" height="220"></canvas>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Recent Orders -->
+            <div class="col s12 l6">
+                <div class="card hoverable" style="border-radius: 18px;">
+                    <div class="card-content">
+                        <div class="center pink-text text-accent-2 !text-xl !mb-8 !mt-0">
+                            <i class="material-icons left">schedule</i> Recent Orders
+                        </div>
+                        <ul class="collection" id="recentOrders">
+                            <!-- Filled by JS -->
+                        </ul>
+                        <div class="center">
+                            <a href="order/sales-orders.html" class="btn pink accent-2 waves-effect waves-light">
+                                View All Orders
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Add inside dashboard-sales.html, after Order Chart -->
+        <div class="col s12 l6">
+            <div class="card hoverable" style="border-radius: 18px;">
+                <div class="card-content">
+                    <div class="center pink-text text-accent-2 !text-xl !mb-8 !mt-0">
+                        <i class="material-icons left">request_quote</i> Quotation Overview
+                    </div>
+                    <canvas id="quoteChart" height="220"></canvas>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+    <!-- Footer -->
+    <footer class="page-footer pink accent-1">
+        <div class="container">
+            <div class="row">
+                <div class="col l6 s12">
+                    <h5 class="white-text text-2xl mb-2">Smile & Sunshine Toy Co.</h5>
+                    <p class="grey-text text-lighten-4">Delivering joy since 2025</p>
+                </div>
+                <div class="col l4 offset-l2 s12">
+                    <h5 class="white-text text-2xl mb-2">Quick Links</h5>
+                    <ul>
+                        <li><a class="grey-text text-lighten-3 mb-2" href="./quote/sales-quotes.html">Manage Quotes</a></li>
+                        <li><a class="grey-text text-lighten-3 mb-2" href="./order/sales-orders.html">Manage Orders</a></li>
+                        <li><a class="grey-text text-lighten-3 mb-2" href="../register.html">Register New Staff</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+        <div class="footer-copyright pink accent-2">
+            <div class="container center px-2">
+                © 2025 Smile & Sunshine | HKIIT Project
+            </div>
+        </div>
+    </footer>
+</body>
+
+</html>

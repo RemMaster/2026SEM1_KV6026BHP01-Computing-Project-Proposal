@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Design Your Toy | Smile & Sunshine</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="/css/styles.css">
+
+    <!-- JS -->
+    <script src="/js/jquery.min.js"></script>
+    <script src="/js/materialize.min.js"></script>
+    <script type="module" src="/js/scripts.mjs"></script>
+</head>
+
+<body>
+    <nav id="navBar"></nav>
+
+    <div class="container">
+        <h4 class="center page-title">Design Your Custom Toy</h4>
+
+        <div class="card mt-16">
+            <div class="card-content">
+                <form id="customToyForm">
+
+                    
+                    <div class="row">
+                        <div class="input-field col s12 m6">
+                            <input id="toyName" type="text" required />
+                            <label for="toyName">Toy Name (e.g. Super Dino)</label>
+                        </div>
+                        <div class="input-field col s12 m6">
+                            <input id="dimensions" type="text" placeholder="e.g. 30cm x 20cm" required />
+                            <label for="dimensions">Dimensions</label>
+                        </div>
+                    </div>
+
+                    <div class="row">
+                        <div class="input-field col s12 m6">
+                            <input id="pantone" type="text" placeholder="e.g. PMS 186 C" />
+                            <label for="pantone">Pantone Color(s)</label>
+                        </div>
+                        <div class="input-field col s12 m6">
+                            <select id="material" required>
+                                <option value="" disabled selected>Choose material</option>
+                                <option value="plush">Plush Fabric</option>
+                                <option value="plastic">Hard Plastic</option>
+                                <option value="wood">Wood</option>
+                                <option value="mixed">Mixed</option>
+                            </select>
+                            <label for="material">Material</label>
+                        </div>
+                    </div>
+
+
+                    <div class="row">
+                        <div class="input-field col s12 m6">
+                            <input id="quantity" type="number" min="1" value="1" required />
+                            <label for="quantity">Quantity</label>
+                        </div>
+                        <div class="file-field input-field col s12 m6">
+                            <label for="sketch" class="active">Upload Sketches (Optional)</label>
+
+                            <div class="btn btn-flat btn-large p-2 !bg-transparent">
+                                <span>
+                                    <i class="material-icons">upload_file</i>
+                                </span>
+                                <input type="file" accept="image/*" id="sketch" multiple>
+                            </div>
+                            <div class="file-path-wrapper">
+                                <input class="file-path validate" type="text">
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="row">
+                        <div class="input-field col s12">
+                            <textarea id="notes" class="materialize-textarea"></textarea>
+                            <label for="notes">Special Instructions (e.g. LED eyes, sound module)</label>
+                        </div>
+                    </div>
+
+                    <div class="center">
+                        <button type="submit" id="submit-btn" class="btn-large pink accent-2 waves-effect waves-light">
+                            Proceed to Quote <i class="material-icons right">arrow_forward</i>
+                        </button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+</body>
+
+</html>

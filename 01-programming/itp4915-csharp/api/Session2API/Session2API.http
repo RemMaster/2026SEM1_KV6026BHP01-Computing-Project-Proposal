@@ -1,0 +1,6 @@
+@Session2API_HostAddress = http://localhost:5047
+
+GET {{Session2API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

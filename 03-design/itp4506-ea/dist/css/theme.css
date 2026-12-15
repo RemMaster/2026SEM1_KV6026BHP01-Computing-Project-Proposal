@@ -1,0 +1,135 @@
+:root {
+    --primary-color: #ff4081;
+    --secondary-color: #f50057;
+    --error-color: #d32f2f;
+    --success-color: #2e7d32;
+}
+
+/* Global */
+body {
+    background: linear-gradient(135deg, #fff8e1, #fff3e0);
+    font-family: "Poppins", sans-serif;
+    min-height: 100dvh;
+}
+
+button,
+input,
+optgroup,
+select,
+textarea {
+    font-family: "Poppins", sans-serif;
+}
+
+.tabs .tab a,
+.btn,
+.btn-large,
+.btn-small,
+.btn-flat {
+    text-transform: none;
+}
+
+/* Logo */
+.logo {
+    height: 50px;
+    margin: 10px;
+}
+
+/* Cards */
+.card {
+    border-radius: 12px;
+}
+
+/* Form Inputs */
+.input-field input:focus+label {
+    color: #ff4081 !important;
+}
+
+.input-field input:focus {
+    border-bottom: 1px solid #ff4081 !important;
+    box-shadow: 0 1px 0 0 #ff4081 !important;
+}
+
+/* Buttons */
+.btn {
+    background: #ff4081;
+    border-radius: 25px;
+    text-transform: none;
+    font-weight: 500;
+}
+
+.btn:hover {
+    background: #f50057;
+}
+
+/* Error Messages */
+.error-msg {
+    color: #d32f2f;
+    font-size: 0.9rem;
+    margin-top: 5px;
+    display: none;
+    animation: fadeIn 0.4s ease;
+}
+
+.success-msg {
+    color: #2e7d32;
+    font-size: 0.9rem;
+    margin-top: 5px;
+    display: none;
+    animation: fadeIn 0.4s ease;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(-10px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Role Toggle Buttons */
+.role-btn {
+    border-radius: 20px;
+    margin: 0 5px;
+}
+
+.role-btn.active {
+    background: #ff4081 !important;
+    color: white !important;
+}
+
+/* Navbar */
+nav .brand-logo {
+    display: flex;
+    align-items: center;
+    white-space: nowrap;
+    overflow: hidden;
+}
+
+/* Custom */
+.radio-xl::before,
+.radio-xl::after {
+    scale: 1.2;
+}
+
+.radio-primary::before {
+    border-color: var(--primary-color) !important;
+}
+
+.radio-primary::after {
+    border-color: var(--primary-color) !important;
+    background-color: var(--primary-color) !important;
+}
+
+.btn-underline {
+    text-decoration: underline;
+    text-underline-offset: 3px;
+}
+
+.btn-hover-underline:hover {
+    text-decoration: underline;
+    text-underline-offset: 3px;
+}

@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Request Quote | Smile & Sunshine</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="/css/styles.css">
+
+    <!-- JS -->
+    <script src="/js/jquery.min.js"></script>
+    <script src="/js/materialize.min.js"></script>
+    <script type="module" src="/js/scripts.mjs"></script>
+</head>
+
+<body>
+    <nav id="navBar"></nav>
+
+    <div class="container">
+        <h4 class="center page-title">Finalize Quote Request</h4>
+
+        <div class="center my-6">
+            <a href="./custom-toy.html"
+                class="pink-text btn-flat btn-hover-underline !text-[16px] line-normal !rounded-full">
+                <i class="material-icons left !mr-2">arrow_back</i>Back
+            </a>
+        </div>
+
+        <div class="card">
+            <div class="card-content">
+                <h5 class="mb-4 text-2xl">Toy Summary</h5>
+                <div id="toySummary"></div>
+            </div>
+        </div>
+
+        <div class="card">
+            <div class="card-content">
+                <h5 class="mb-4 text-2xl">Payment Preference</h5>
+                <form id="quotePaymentForm">
+                    <p class="!mb-4">
+                        <label>
+                            <input class="with-gap" name="payment" type="radio" value="deposit" checked />
+                            <span class="!text-xl text-black radio-xl radio-primary">50% Deposit</span>
+                        </label>
+                    </p>
+                    <p class="!mb-4">
+                        <label>
+                            <input class="with-gap" name="payment" type="radio" value="full" />
+                            <span class="!text-xl text-black radio-xl radio-primary">Full Payment</span>
+                        </label>
+                    </p>
+
+                    <div class="center mt-[30px]">
+                        <button type="submit" class="btn-large pink accent-2 waves-effect waves-light !block w-full">Submit Quote Request</button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+</body>
+
+</html>

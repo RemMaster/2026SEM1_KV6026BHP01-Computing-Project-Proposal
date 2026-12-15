@@ -1,0 +1,84 @@
+{
+  "executed_at_utc": "2026-10-27T01:04:30.950453+00:00",
+  "platform": "Linux-6.1.155+-x86_64-with-glibc2.43",
+  "python": "3.12.8",
+  "preflight": {
+    "source_readable": true,
+    "restored_original_files": 32,
+    "original_sha256_matches": 32,
+    "zip_write_open_crc_readback": "passed"
+  },
+  "suites": {
+    "core": {
+      "passed": 59,
+      "failed": 0,
+      "errors": 0,
+      "evidence": "test-results/core.json"
+    },
+    "evidence": {
+      "passed": 42,
+      "failed": 0,
+      "errors": 0,
+      "evidence": "test-results/evidence.json"
+    },
+    "workflows": {
+      "passed": 33,
+      "failed": 0,
+      "errors": 0,
+      "evidence": "test-results/workflows.json"
+    },
+    "browser": {
+      "passed": 62,
+      "failed": 0,
+      "errors": 0,
+      "evidence": "test-results/browser.json"
+    },
+    "poster-tool": {
+      "passed": 5,
+      "failed": 0,
+      "errors": 0,
+      "evidence": "test-results/poster-tool.json"
+    }
+  },
+  "not_executed": [
+    "User actual local database and existing private uploads",
+    "Windows / macOS",
+    "Firefox / Safari / WebKit",
+    "Production deployment / external HTTPS",
+    "Load testing, full disk, abrupt process kill"
+  ],
+  "notes": [
+    "Old tests_new_features.py hardcoded 17-passed text removed; counted only as one completed script, not 17 test cases.",
+    "Expected forced database failure in workflows.log tests rollback and file cleanup; the testcase passed.",
+    "Browser test image fixtures are synthetic PNGs for testing, not real promotional photographs.",
+    "Earlier implementation/test-harness failures and retries are retained under test-results/attempts; only latest suite runs reported as final.",
+    "Original source did not include the old promotional image binary; bundled image is a newly made, labelled fictional demo poster."
+  ],
+  "scripts": {
+    "tests_new_features.py": {
+      "status": "passed",
+      "evidence": "test-results/new-features.log"
+    },
+    "ruff_F_checks": {
+      "status": "passed",
+      "evidence": "test-results/lint.log"
+    },
+    "python_compileall": {
+      "status": "passed"
+    }
+  },
+  "package": {
+    "status": "passed",
+    "evidence": "test-results/package.json",
+    "checks": [
+      "zip_crc_all_members",
+      "sha256_every_project_file",
+      "required_source_templates_assets_tests",
+      "no_private_database_or_credentials",
+      "extracted_start_demo_actual_launcher_output",
+      "extracted_http_home_200",
+      "extracted_bundled_image_200",
+      "extracted_random_demo_accounts_created"
+    ]
+  }
+}

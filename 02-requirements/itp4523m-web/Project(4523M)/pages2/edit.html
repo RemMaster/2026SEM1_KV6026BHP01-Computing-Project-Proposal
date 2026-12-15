@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Edit Item</title>
+    <link rel="stylesheet" href="../style/style.css">
+    <link rel="stylesheet" href="../style/font.css">
+    <link rel="stylesheet" href="../style/index.css">
+    <link rel="stylesheet" href="../style/order.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Comic+Neue:wght@700&family=Montserrat:wght@200&display=swap" rel="stylesheet">
+    <script type="text/javascript" src="../script/main.js"></script>
+    <script type="text/javascript" src="../script/order.js"></script>
+</head>
+<body>
+    <div class="container">
+        <!--	header	-->
+        <header>
+			<div class="menu_btn_container" onclick="changeIcon(this);toggleNav()">
+				<div class="menu_btn">
+					<div class="menu_icon">
+						<span class="bar" id="bar1"></span>
+						<span class="bar" id="bar2"></span>
+					</div>
+				</div>
+			</div>
+			<div class="side_nav" id="sideNav">
+				<div class="side_menu">
+                    <a class="Sunshine_menu"><img src="../source/other/SunShine.png" alt="">                        
+                        <div class="welcome_content">
+                            <span class="hi">Welcome!</span>
+                        </div>
+                    </a>
+					<div class="menu_list_container">
+						<ul>
+                            <li><a href="../supplier.html">My Home</a></li>
+                            <li><a href="../pages2/edit.html">Insert Item</a></li>
+                            <li><a href="../pages2/insert.html">Edit Item</a></li>
+                            <li><a href="../pages2/report.html">Generate Report</a></li>
+                            <li><a href="../index.html"><img src="../source/other/logout.png"></a></li>
+						</ul>
+					</div>
+				</div>
+			</div>
+		</header>
+
+        <main>
+            <div class="main_container">
+                <div class="page_title">
+                    <h1>Edit Item</h1>
+                </div>
+
+                <div class="mb-3">
+                    <label for="sortOptions">Sort by:</label>
+                    <select id="sortOptions" class="custom-select" onchange="sortProducts()">
+                        <option value="price_desc">Item Price (High to Low)</option>
+                        <option value="price_asc">Item Price (Low to High)</option>
+                        <option value="stock_desc">Stock Quantity (High to Low)</option>
+                        <option value="stock_asc">Stock Quantity (Low to High)</option>
+                    </select>
+                </div>
+
+                <table class="custom-table" id="productTable">
+                    <thead>
+                        <tr>
+                            <th>Item #</th>
+                            <th>Item</th>
+                            <th>Item Price</th>
+                            <th>Stock Quantity</th>
+                            <th>Modify Quantity</th>
+                        </tr>
+                    </thead>
+                    <tbody id="productTableBody">
+                        <!-- 商品數據由 JS 動態填充 -->
+                    </tbody>
+                </table>
+
+                <div class="form-group">
+                    <div  class="nozh">
+                        <a href="./insert.html">
+                            <button class="submit-btn" onclick="submitOrder()">Confirm</button>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </main>
+
+        <footer>
+            <div class="footer_Inner">
+				<span>&copy;2025 IVE(ST).SE1B Ben&Tony all rights reserved.</span>
+            </div>
+        </footer>
+    </div>
+</body>
+</html>

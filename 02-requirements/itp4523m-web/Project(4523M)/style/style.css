@@ -1,0 +1,310 @@
+html,
+body {
+	width: 100%;
+	height: 100%;
+	margin: 0px;
+	overflow-x: hidden;
+}
+
+ul {
+	padding: 50px;
+	margin: 50px;
+	list-style: none;
+}
+
+.container {
+	margin: 0;
+	width: 100%;
+	height: auto;
+	background-color: #FFDF8D;
+	background-image: url("../source/other/background1.png");
+	background-repeat: repeat;
+}
+
+header {
+	width: 100%;
+	height: auto;
+}
+
+main {
+	width: 100%;
+	height: 100%;
+}
+
+footer {
+	margin-top: 55px;
+	width: 100%;
+	height: auto;
+	background-color: #FFD466;
+	text-align: center;
+	border-top: 1px solid #fff1f1;
+	/* 上方頁面接縫處的白 */
+}
+
+/* 
+* page title style
+*/
+/* start */
+.page_title {
+	width: auto;
+	text-align: center;
+}
+
+.page_title h1 {
+	margin-top: 0;
+	padding-top: 3vw;
+}
+/* end */
+
+/* 
+* menu button style
+*/
+/* start */
+.menu_btn_container {
+	cursor: pointer;
+	position: fixed;
+	width: 150px;
+	height: auto;
+	top: 2%;
+	right: 2%;
+	z-index: 100;
+}
+
+#menu_btn {
+	position: absolute;
+	text-align: center;
+	width: auto;
+	height: auto;
+	box-sizing: content-box;
+	top: 0px;
+	right: 0px;
+}
+
+.menu_btn .menu_icon {
+	display: flex;
+	flex-direction: column;
+	position: absolute;
+	height: 150px;
+	margin: 0 auto;
+	top: 45%;
+	left: 28%;
+	bottom: 35%;
+	right: 28%;
+	z-index: 1;
+}
+
+.menu_btn .bar {
+	position: relative;
+	width: 65px;
+	height: 10px;
+	background-color: white;
+	margin: 5px auto;
+	transition: 0.4s;
+	border-radius: 5px;
+	right: 4px;
+}
+
+.menu_btn:hover .bar {
+	transform: scale(1.1);
+}
+
+.change #bar1 {
+	transform: rotate(-45deg) translate(-6px, 7px);
+}
+
+.change #bar2 {
+	transform: rotate(45deg) translate(-6px, -7px);
+}
+/* end */
+
+/* 
+* side navigation menu style
+*/
+/* start */
+.side_nav {
+	display: flex wrap;
+	padding: 0;
+	height: 0;
+	width: 100%;
+	position: fixed;
+	z-index: 10;
+	background-color: #FFD466;
+	overflow: hidden;
+	visibility: hidden;
+	transition: all 0.5s;
+	font-size: 0;
+}
+
+.side_menu {
+	display: inline-block;
+	width: 30%;
+	vertical-align: middle;
+	z-index: 10;
+}
+
+.shadow {
+	width: 100%;
+}
+
+.menu_list_container {
+	position: relative;
+	width: 100%;
+}
+
+.menu_list_container img {
+	position: relative;
+	margin: 30%;
+	width: 80px;
+	height: 80px;
+}
+
+.side_menu ul {
+	text-align: center;
+}
+
+/* 用於更改menu的文字size */
+.side_menu a {
+	text-decoration: none;
+	margin: 10px auto;
+	display: block;
+	width: auto;
+	color: black;
+	transition: 0.3s;
+	font-size: 45px;
+	z-index: 200;
+}
+
+.side_menu a:hover {
+	opacity: 100%;
+	transform: scale(1.3);
+	color: floralwhite;
+}
+/* end */
+
+/* 
+* footer style
+*/
+/* start */
+.footer_nav {
+	display: flex;
+	width: inherit;
+	height: auto;
+	position: relative;
+	justify-content: center;
+	align-items: center;
+}
+
+.footer_nav img {
+	position: relative;
+	margin: 30%;
+	width: 80px;
+	height: 80px;
+}
+
+.footer_nav li {
+	padding: 15px 10px;
+	justify-content: center;
+	align-items: center;
+}
+
+.footer_nav li:hover {
+	transform: scale(1.5);
+}
+
+/* 用於更改home的文字size */
+.footer_nav a {
+	text-decoration: none;
+	color: #000;
+	transition: 0.2s;
+	font-size: 48px;
+}
+
+.footer_nav a:hover {
+	text-decoration: none;
+	color: floralwhite;
+}
+
+/* 下方頁面接縫處的白 */
+.footer_Inner {
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	position: relative;
+	border-top: 1px solid #F1F1F1;
+	height: auto;
+}
+
+.footer_Inner span {
+	margin: 5px;
+	font-size: 24px;
+}
+/* end */
+
+@media screen and (max-width:1280px) {
+	.menu_btn {
+		transform: scale(0.75);
+	}
+
+	.menu_btn_container{
+		top: 1%;
+		right: 1%;
+	}
+
+	.side_nav {
+		overflow: hidden;
+	}
+
+	.side_menu {
+		position: absolute;
+		display: flex;
+		margin:auto;
+		width: 100%;
+		height: 100%;
+		justify-self: center;
+		align-items: center;
+	}
+
+
+	.footer_nav a {
+		font-size: 28px;
+	}
+
+	.footer_Inner span {
+		font-size: 24px;
+	}
+
+	.footer_nav img {
+		width: 80px;
+		height: 80px;
+	}
+
+}
+
+@media screen and (max-width:680px) {
+	.menu_btn {
+		transform: scale(0.6);
+	}
+
+	.menu_btn_container{
+		top: 0;
+		right: 0;
+	}
+
+	.side_menu a {
+		font-size: 42px;
+	}
+
+	.footer_nav li {
+		width: 100%;
+		margin: 0;
+		padding: 0;
+	}
+
+	.footer_nav a {
+		font-size: 26px;
+	}
+
+	.footer_Inner span {
+		font-size: 18px;
+	}
+}

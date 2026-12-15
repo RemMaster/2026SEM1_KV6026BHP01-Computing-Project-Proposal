@@ -1,0 +1,113 @@
+.main_container {
+	position: relative;
+	width: 100%;
+}
+
+.Sunshine_body {
+	position: relative;
+	width: 25%;
+	padding: 5%;
+	z-index: 1;
+	animation: lineInFromLeft 1s;
+	font-size: 150%;
+}
+
+.Sunshine_nav {
+	position: absolute;
+	margin: 0 auto;
+	top: 10%;
+	right: 27%;
+	width: 35%;
+	text-align: center;
+	animation: fadeIn 3s;
+}
+
+.Sunshine_nav .nav_container {
+	width: 80%;
+}
+
+.Sunshine_nav img {
+	width: 40%;
+	border-top: 2px solid #fff;
+	border-bottom: 2px solid #fff;
+	border-left: 2px solid #fff;
+	border-right: 2px solid #fff;
+	border-radius: 15px 15px 15px 15px;
+}
+
+.Sunshine_welcome {
+	position: absolute;
+	top: 2%; 
+	right: 25vw;
+	width: 20%;
+	text-align: center;
+	z-index: 1;
+	animation: fadeIn 3s;
+}
+
+.welcome_content {
+	position: absolute;
+	top: 20%;
+	left: 10%;
+	width: 80%;
+	text-align: center;
+}
+
+.Sunshine_menu {
+	opacity: 25%;
+	position: absolute;
+	margin: 0 auto;
+	top: 10%;
+	right: 5%;
+	width: 35%;
+	text-align: center;
+}
+
+.Sunshine_menu img {
+	width: 25%;
+	border-top: 1px solid #000000;
+	border-bottom: 1px solid #000000;
+	border-left: 1px solid #000000;
+	border-right: 1px solid #000000;
+	border-radius: 15px 15px 15px 15px;
+	cursor: pointer;
+    transition: transform 0.3s;
+}
+
+@media screen and (max-width: 1280px) {
+	.hi {
+		font-size: 4vw;
+	}
+}
+/* 
+ * The following are animation effects of the banner and the photo
+ */
+@keyframes lineInFromLeft {
+	0% {
+		left: -400px;
+	}
+
+	100% {
+		left: 0;
+	}
+}
+
+@keyframes lineInFromRight {
+	0% {
+		right: -800px;
+	}
+
+	100% {
+		right: 0;
+	}
+}
+
+@keyframes fadeIn {
+	0% {
+		opacity: 0;
+	}
+
+	100% {
+		opacity: 1;
+	}
+}

@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Update Information</title>
+    <link rel="stylesheet" href="../style/style.css">
+    <link rel="stylesheet" href="../style/font.css">
+    <link rel="stylesheet" href="../style/index.css">
+    <link rel="stylesheet" href="../style/order.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Comic+Neue:wght@700&family=Montserrat:wght@200&display=swap" rel="stylesheet">
+    <script type="text/javascript" src="../script/main.js"></script>
+    <script type="text/javascript" src="../script/.js"></script>
+</head>
+<body>
+    <div class="container">
+        <!--	header	-->
+        <header>
+			<div class="menu_btn_container" onclick="changeIcon(this);toggleNav()">
+				<div class="menu_btn">
+					<div class="menu_icon">
+						<span class="bar" id="bar1"></span>
+						<span class="bar" id="bar2"></span>
+					</div>
+				</div>
+			</div>
+			<div class="side_nav" id="sideNav">
+				<div class="side_menu">
+                    <a class="Sunshine_menu"><img src="../source/other/SunShine.png" alt="">                        
+                        <div class="welcome_content">
+                            <span class="hi">Welcome!</span>
+                        </div>
+                    </a>
+					<div class="menu_list_container">
+						<ul class="customer_index">
+							<li><a href="../pages/CustomerIndex.html">My Home</a></li>
+							<li><a href="../pages/order.html">Make Order</a></li>
+							<li><a href="../pages/order_record.html">Order Record</a></li>
+							<li><a href="../pages/information.html">Information</a></li>
+							<li><a href="../index.html"><img src="../source/other/logout.png"></a></li>
+						</ul>
+					</div>
+				</div>
+			</div>
+		</header>
+
+        <main>
+            <div class="main_container">
+                <div class="Sunshine_nav"><img src="../source/other/SunShine.png" alt=""></div>
+                <div class="Sunshine_body">Smile & Sunshine</div>
+                <div class="Sunshine_welcome">
+                </div>
+            </div>
+
+            <div class="main_container">
+                <div class="page_title">
+                    <h2>Update Information</h2>
+                </div>
+
+                <div class="order-form">
+                    <div class="form-group">
+                        <label for="OldPassword">Old Password:</label>
+                        <input type="text" id="OldPassword" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="NewPassword">New Password:</label>
+                        <input type="text" id="NewPassword" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="CustomerID">Your Customer ID:</label>
+                        <input type="text" id="CustomerID" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="Name">Name:</label>
+                        <input type="text" id="Name" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="Email">Email:</label>
+                        <input type="text" id="Email" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="PhoneNumber">Phone Number:</label>
+                        <input type="text" id="PhoneNumber" required>
+                    </div>
+
+                    
+                    <div class="form-group">
+                        <label for="WarehouseAddress">Warehouse Address:</label>
+                        <input type="text" id="WarehouseAddress" required>
+                    </div>
+
+                    <div class="form-group">
+                        <div  class="nozh">
+                            <a href="../index.html">
+                                <button class="submit-btn" onclick="submitOrder()">Confirm</button>
+                            </a>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <span> <hr> </span>
+                    </div>
+
+                    <div class="form-group">
+                        <div class="nozh">
+                            <a href="./login.html">
+                                <button class="NoAccount-btn" onclick="submitOrder()">Back</button>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+
+        <footer>
+            <div class="footer_Inner">
+				<span>&copy;2025 IVE(ST).SE1B Ben&Tony all rights reserved.</span>
+            </div>
+        </footer>
+    </div>
+</body>
+</html>

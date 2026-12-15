@@ -1,0 +1,20 @@
+<resources>
+    <string name="app_name">ITP4501 Project</string>
+    <string-array name="opponent_name">
+        <item>Ben 10</item>
+        <item>7-Eleven</item>
+        <item>Kirito</item>
+        <item>Ivan</item>
+        <item>May</item>
+        <item>Rem</item>
+        <item>Dio</item>
+        <item>Duolingo</item>
+    </string-array>
+    <string-array name="guess">
+        <item>0</item>
+        <item>5</item>
+        <item>10</item>
+        <item>15</item>
+        <item>20</item>
+    </string-array>
+</resources>

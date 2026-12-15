@@ -1,0 +1,24 @@
+[
+    {
+        "type": "customer",
+        "name": "Alice Wong",
+        "email": "customer1@example.com",
+        "password": "cust123",
+        "phone": "91234567"
+    },
+    {
+        "type": "sales",
+        "name": "Bob Chan",
+        "email": "sales1@example.com",
+        "password": "sales123",
+        "phone": "98765432",
+        "staffNumber": "S001"
+    },
+    {
+        "type": "customer",
+        "name": "David Lee",
+        "email": "customer2@example.com",
+        "password": "toy456",
+        "phone": "92345678"
+    }
+]

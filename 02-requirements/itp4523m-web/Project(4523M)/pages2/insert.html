@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+    <meta charset="UTF-8">
+    <title>Insert Item</title>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="../style/style.css">
+    <link rel="stylesheet" href="../style/font.css">
+    <link rel="stylesheet" href="../style/index.css">
+    <link rel="stylesheet" href="../style/order_record.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Comic+Neue:wght@700&family=Montserrat:wght@200&display=swap" rel="stylesheet">
+    <script type="text/javascript" src="../script/main.js"></script>
+    <script type="text/javascript" src="../script/insert_item.js"></script>
+</head>
+
+<body>
+    <div class="container">
+        <!--	header	-->
+        <header>
+            <div class="menu_btn_container" onclick="changeIcon(this);toggleNav()">
+                <div class="menu_btn">
+                    <div class="menu_icon">
+                        <span class="bar" id="bar1"></span>
+                        <span class="bar" id="bar2"></span>
+                    </div>
+                </div>
+            </div>
+            <div class="side_nav" id="sideNav">
+                <div class="side_menu">
+                    <a class="Sunshine_menu"><img src="../source/other/SunShine.png" alt="">                        
+                        <div class="welcome_content">
+                            <span class="hi">Welcome!</span>
+                        </div>
+                    </a>
+                    <div class="menu_list_container">
+						<ul>
+                            <li><a href="../supplier.html">My Home</a></li>
+                            <li><a href="../pages2/edit.html">Insert Item</a></li>
+                            <li><a href="../pages2/insert.html">Edit Item</a></li>
+                            <li><a href="../pages2/report.html">Generate Report</a></li>
+                            <li><a href="../index.html"><img src="../source/other/logout.png"></a></li>
+						</ul>
+                    </div>
+                </div>
+            </div>
+        </header>
+
+        <main>
+            <div class="main_container">
+                <div class="page_title">
+                    <h1>Insert Item</h1>
+                </div>
+                
+                <div class="filter-section">
+                    <label for="sortOptions">Sort by:</label>
+                    <select id="sortOptions" class="custom-select" onchange="sortOrders()">
+                        <option value="delivery_date_asc">Insert Item Date (Ascending)</option>
+                        <option value="delivery_date_desc">Insert Item Date (Descending)</option>
+                        <option value="order_date_asc">Item Price (Ascending)</option>
+                        <option value="order_date_desc">Item Price (Descending)</option>
+                    </select>
+                </div>
+
+                <table class="custom-table" id="orderTable">
+                    <thead>
+                        <tr>
+                            <th>Item ID</th>
+                            <th>Material Image</th>
+                            <th>Item Description</th>
+                            <th>Stock Item Quantity</th>
+                            <th>Price</th>
+                        </tr>
+                    </thead>
+                    <tbody id="orderTableBody"></tbody>
+                </table>
+            </div>
+        </main>
+
+        <!-- 訂單詳情彈窗 -->
+        <div id="detailModal" class="custom-modal">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h3>Oreder Details</h3>
+                    <span class="close-btn" onclick="closeModal()">&times;</span>
+                </div>
+                <div class="modal-body">
+                    <table class="custom-table">
+                        <thead>
+                            <tr>
+                                <th>Item ID</th>
+                                <th>Item Name</th>
+                                <th>Quantity</th>
+                                <th>Supplier ID</th>
+                            </tr>
+                        </thead>
+                        <tbody id="modalDetailTableBody"></tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+
+        <!-- 編輯訂單彈窗 -->
+        <div id="editModal" class="custom-modal">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h3>Edit Details</h3>
+                    <span class="close-btn" onclick="closeModal()">&times;</span>
+                </div>
+                <!-- 以下的form-group使用的為oreder_record.css -->
+                <div class="modal-body">
+                    <form id="editForm">
+                        <div class="form-group">
+                            <label for="editOrderId">Item ID</label>
+                            <input type="text" id="editOrderId" readonly>
+                        </div>
+                        <div class="form-group">
+                            <label for="editDeliveryAddress">Price</label>
+                            <input type="text" id="editDeliveryAddress">
+                        </div>
+                        <div class="form-group">
+                            <label for="editDeliveryDate">Sale Date</label>
+                            <input type="date" id="editDeliveryDate">
+                        </div>
+                        <div class="form-buttons">
+                            <button type="button" class="confirm-btn" onclick="saveEdit()">Save</button>
+                            <button type="button" class="cancel-btn" onclick="closeModal()">Cancel</button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+
+        <footer>
+            <div class="footer_Inner">
+				<span>&copy;2025 IVE(ST).SE1B Ben&Tony all rights reserved.</span>
+            </div>
+        </footer>
+    </div>
+</body>
+</html>

@@ -1,0 +1,61 @@
+# Dependencies and build outputs
+node_modules/
+.venv/
+venv/
+env/
+__pycache__/
+*.pyc
+.gradle/
+build/
+bin/
+obj/
+target/
+out/
+.vs/
+.idea/
+packages/
+*.class
+*.dll
+*.pdb
+*.exe
+*.msi
+*.nupkg
+
+# Large binaries and virtual machines
+*.apk
+*.mp4
+*.mov
+*.vmdk
+*.vmem
+*.vmss
+*.vmsd
+*.vmx
+*.nvram
+*.iso
+*.zip
+*.7z
+*.rar
+
+# Private data and credentials
+instance/
+.env
+.env.*
+*.key
+*.pem
+*.pfx
+*.p12
+*.sqlite
+*.sqlite3
+*.db
+*.db-shm
+*.db-wal
+*.suo
+*.user
+
+# OS files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Local setup helper (not part of the evidence)
+COPY_EVIDENCE.ps1

@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Login | Smile & Sunshine</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="/css/styles.css">
+
+    <!-- JS -->
+    <script src="/js/jquery.min.js"></script>
+    <script src="/js/materialize.min.js"></script>
+    <script type="module" src="/js/scripts.mjs"></script>
+</head>
+
+<body>
+    <div class="container max-w-md mt-16">
+        <div class="card">
+            <div class="card-content center">
+                <h4 class="pink-text text-accent-2 text-3xl mb-2">Welcome Back!</h4>
+                <p>Login to continue</p>
+            </div>
+            <div class="card-content">
+                <form id="loginForm">
+                    <div class="input-field">
+                        <input id="loginEmail" type="email" required />
+                        <label for="loginEmail">Email</label>
+                    </div>
+                    <div class="input-field">
+                        <input id="loginPassword" type="password" required />
+                        <label for="loginPassword">Password</label>
+                    </div>
+                    <div class="center mt-6">
+                        <button type="submit" class="btn waves-effect waves-light">Login</button>
+                    </div>
+                    <div class="center mt-5">
+                        <span class="error-msg" id="loginError">Invalid email or password</span>
+                    </div>
+                </form>
+                <div class="center mt-6">
+                    <p>Don't have an account? <a href="./register.html" class="pink-text">Register</a></p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+</body>
+
+</html>

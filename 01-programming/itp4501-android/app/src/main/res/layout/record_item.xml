@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="horizontal"
+    android:padding="8dp">
+
+    <TextView
+        android:id="@+id/tvDate"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:fontFamily="@font/luckiestguy_regular"
+        android:text="yy-mm-dd"
+        android:textColor="@color/lBlue"
+        android:textStyle="bold" />
+
+    <TextView
+        android:id="@+id/tvTime"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:fontFamily="@font/luckiestguy_regular"
+        android:text="XX:XX:XX"
+        android:textColor="@color/lBlue"
+        android:textStyle="bold" />
+
+    <TextView
+        android:id="@+id/tvOppoName"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:fontFamily="@font/luckiestguy_regular"
+        android:text="Opponent"
+        android:textColor="@color/lBlue"
+        android:textStyle="bold" />
+
+    <TextView
+        android:id="@+id/tvWin"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:fontFamily="@font/luckiestguy_regular"
+        android:text="Result"
+        android:textColor="@color/lBlue"
+        android:textStyle="bold" />
+
+</LinearLayout>

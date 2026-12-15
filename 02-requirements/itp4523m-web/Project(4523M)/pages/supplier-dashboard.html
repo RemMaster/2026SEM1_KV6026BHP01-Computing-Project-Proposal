@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Supplier Dashboard</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: sans-serif;
+    }
+
+    .container {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+    }
+
+    .background {
+      position: absolute;
+      background-color: #FFDF8D;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background-image: url("../source/other/background1.png");
+      background-size: cover;
+      background-position: center;
+      filter: blur(2px);
+    }
+
+    .panel {
+      background-color: rgba(255, 255, 255, 0.9); /* Light gray with transparency */
+      border-radius: 15px;
+      padding: 20px;
+      width: 80%;
+      max-width: 600px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+      position: relative;
+    }
+
+    header {
+      text-align: center;
+    }
+
+    .logo {
+      font-size: 24px;
+      color: #FFA500; /* Orange */
+      font-weight: bold;
+    }
+
+    header h1 {
+      color: #FFA500; /* Orange */
+      font-family: sans-serif;
+      font-weight: bold;
+      margin: 10px 0;
+    }
+
+    header p {
+      color: #ed8200; /* Lighter orange */
+      font-size: 17px;
+    }
+
+    .welcome {
+      text-align: center;
+      margin: 20px 0;
+    }
+
+    .welcome h2 {
+      font-size: 36px;
+      font-weight: bold;
+      color: black;
+      margin: 0;
+    }
+
+    .welcome h3 {
+      font-size: 24px;
+      font-weight: bold;
+      color: black;
+      margin: 5px 0;
+    }
+
+    .buttons {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+
+    .buttons button {
+      background-color: #FFFF00; /* Yellow */
+      color: black;
+      border: 2px solid black;
+      border-radius: 5px;
+      padding: 10px 20px;
+      margin: 10px 0;
+      font-size: 16px;
+      cursor: pointer;
+      transition: background-color 0.3s;
+    }
+
+    .buttons button:hover {
+      background-color: #FFD700; /* Darker yellow on hover */
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="background"></div>
+    <div class="panel">
+      <header>
+        <div class="logo">Logo</div>
+        <h1>Smile & Sunshine Limited</h1>
+        <p>Your smiles is our priority</p>
+      </header>
+      <div class="welcome">
+        <h2>WELCOME</h2>
+        <h3>SUPPLIER</h3>
+      </div>
+      <div class="buttons">
+        <button>Insert Items</button>
+        <button>Edit Items</button>
+        <button>Generate Report</button>
+      </div>
+    </div>
+  </div>
+</body>
+</html>

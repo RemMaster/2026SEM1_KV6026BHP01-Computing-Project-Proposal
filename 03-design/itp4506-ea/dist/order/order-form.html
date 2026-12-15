@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Order Form | Smile & Sunshine</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="/css/styles.css">
+
+    <!-- JS -->
+    <script src="/js/jquery.min.js"></script>
+    <script src="/js/materialize.min.js"></script>
+    <script type="module" src="/js/scripts.mjs"></script>
+</head>
+
+<body>
+    <nav id="navBar"></nav>
+
+    <div class="container">
+        <h4 class="center page-title">Checkouts</h4>
+
+        <div class="center my-6">
+            <a href="./wishlist.html"
+                class="pink-text btn-flat btn-hover-underline !text-[16px] line-normal !rounded-full">
+                <i class="material-icons left !mr-2">home</i>Continue shipping
+            </a>
+        </div>
+
+        <div id="wishlistItems" class="pb-4"></div>
+
+        <div class="bg-white p-[24px] rounded-[12px] my-[30px]">
+            <div>
+                <h5 class="mb-4 text-2xl">Order Summary</h5>
+                <p class="mb-3">
+                    <span>Subtotal</span>
+                    <span class="right" id="subtotalAmount">HK$0.00</span>
+                </p>
+                <p class="mb-3">
+                    <span>Shipping</span>
+                    <span class="right" id="deliveryFee">HK$0.00</span>
+                </p>
+                <p class="text-xl">
+                    <strong>Estimated Total</strong>
+                    <strong class="right" id="totalAmount">HK$0.00</strong>
+                </p>
+            </div>
+            <div class="divider my-8"></div>
+            <div>
+                <p>
+                    <strong class="text-xl">Choose how to pay</strong>
+                </p>
+                <form id="paymentForm" class="py-4">
+                    <p class="mb-4">
+                        <label>
+                            <input class="with-gap" name="payment" type="radio" value="credit" checked />
+                            <span class="!text-xl text-black radio-xl radio-primary">Credit Card</span>
+                        </label>
+                    </p>
+                    <p class="mb-4">
+                        <label>
+                            <input class="with-gap" name="payment" type="radio" value="paypal" />
+                            <span class="!text-xl text-black radio-xl radio-primary">PayPal</span>
+                        </label>
+                    </p>
+                    <p class="mb-4">
+                        <label>
+                            <input class="with-gap" name="payment" type="radio" value="fps" />
+                            <span class="!text-xl text-black radio-xl radio-primary">FPS</span>
+                        </label>
+                    </p>
+
+                    <div class="pt-6">
+                        <div class="input-field">
+                            <input id="deliveryDate" type="text" class="datepicker">
+                            <label for="deliveryDate">Preferred Delivery Date</label>
+                        </div>
+                    </div>
+
+                    <div class="center pt-6">
+                        <button type="submit" class="btn-large pink accent-2 waves-effect waves-light !block w-full">Process to
+                            Checkout</button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+</body>
+
+</html>

@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Wishlist | Smile & Sunshine</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="/css/styles.css">
+
+    <!-- JS -->
+    <script src="/js/jquery.min.js"></script>
+    <script src="/js/materialize.min.js"></script>
+    <script type="module" src="/js/scripts.mjs"></script>
+</head>
+
+<body>
+    <nav id="navBar"></nav>
+
+    <div class="container">
+        <h4 class="center page-title">Browse Toys</h4>
+
+        <div class="row">
+            <div class="col s12">
+                <div class="flex justify-between items-center">
+                    <div class="input-field flex-grow mr-4">
+                        <i class="material-icons prefix pt-1 pink-text text-accent-2">search</i>
+                        <input id="searchInput" type="text" class="validate">
+                        <label for="searchInput">Search (name, price, etc.)</label>
+                    </div>
+                    <div>
+                        <button class="btn-flat waves-effect text-pink text-accent-2 rounded-full px-3" id="clearSearchBtn">
+                            <i class="material-icons">clear</i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="row" id="toyCatalog"></div>
+
+        <div class="center p-8 sticky bottom-0 z-[1] w-fit !mx-auto hidden" id="goToOrderBtn">
+            <a href="./order-form.html" class="btn-large waves-effect waves-light rounded-full">
+                Proceed to Order <i class="material-icons right">arrow_forward</i>
+            </a>
+        </div>
+    </div>
+</body>
+
+</html>

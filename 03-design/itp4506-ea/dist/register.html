@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Register | Smile & Sunshine</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="/css/styles.css">
+
+    <!-- JS -->
+    <script src="/js/jquery.min.js"></script>
+    <script src="/js/materialize.min.js"></script>
+    <script type="module" src="/js/scripts.mjs"></script>
+</head>
+
+<body>
+    <div class="container max-w-md mt-16">
+        <div class="card">
+            <div class="card-content">
+                <div class="center">
+                    <h4 class="pink-text text-accent-2 text-3xl mb-2">Create Account</h4>
+                </div>
+
+                <!-- Role Toggle -->
+                <div class="center my-6">
+                    <a class="waves-effect btn-flat role-btn active" data-role="customer">Customer</a>
+                    <a class="waves-effect btn-flat role-btn" data-role="sales">Sales Personnel</a>
+                </div>
+
+                <form id="registerForm">
+                    <div class="row">
+                        <div class="input-field col s12">
+                            <input id="name" type="text" required />
+                            <label for="name">Full Name</label>
+                            <span class="error-msg" id="nameError">Name is required</span>
+                        </div>
+
+                        <div class="input-field col s12">
+                            <input id="email" type="email" required />
+                            <label for="email">Email</label>
+                            <span class="error-msg" id="emailError">Valid email required</span>
+                        </div>
+
+                        <div class="input-field col s12">
+                            <input id="phone" type="tel" required />
+                            <label for="phone">Phone Number</label>
+                            <span class="error-msg" id="phoneError">8-digit phone required</span>
+                        </div>
+
+                        <!-- Staff Number (Sales Only) -->
+                        <div id="staffField" class="hidden left !w-full">
+                            <div class="input-field col s12">
+                                <input id="staffNumber" type="text" />
+                                <label for="staffNumber">Staff Number (e.g. S001)</label>
+                                <span class="error-msg" id="staffError">Staff number required for sales personnel</span>
+                            </div>
+                        </div>
+
+                        <div class="input-field col s12">
+                            <input id="password" type="password" required />
+                            <label for="password">Password</label>
+                            <span class="error-msg" id="passError">Min 6 characters</span>
+                        </div>
+
+                        <div class="input-field col s12">
+                            <input id="confirmPassword" type="password" required />
+                            <label for="confirmPassword">Confirm Password</label>
+                            <span class="error-msg" id="confirmError">Passwords must match</span>
+                        </div>
+
+                        <div class="col s12 mt-6">
+                            <label>
+                                <input type="checkbox" class="filled-in" id="terms" required />
+                                <span>I agree to the <a href="#" class="pink-text">Terms & Conditions</a></span>
+                            </label>
+                        </div>
+
+                        <div class="col s12 center mt-6">
+                            <button type="submit" class="btn waves-effect waves-light">Register</button>
+                        </div>
+
+                        <div class="col s12 center mt-5">
+                            <span class="success-msg" id="successMsg">Registration successful!</span>
+                        </div>
+                    </div>
+                </form>
+
+                <div class="center mt-6">
+                    <p>Already have an account? <a href="./index.html" class="pink-text">Login</a></p>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+
+</html>
