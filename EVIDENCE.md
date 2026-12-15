@@ -2,7 +2,7 @@
 
 Commit containing the evidence: [`d7c265e`](https://github.com/RemMaster/2026SEM1_KV6026BHP01-Computing-Project-Proposal/commit/d7c265e5c1042387119e978c0e357c0e26beddd1).
 
-Fill in each commit hash once the evidence is committed. Keep this file consistent with Table 2.2 of the portfolio.
+Keep this file consistent with Table 2.2 of the portfolio.
 
 | SFIA skill | Level | Evidence | Repository path | Commit / tag |
 |---|---|---|---|---|
